@@ -9,7 +9,7 @@ on:
 
 jobs:
   build-android:
-    runs-on: ubuntu-20.04  # Use older Ubuntu to avoid PEP 668 issues
+    runs-on: ubuntu-latest  # Use latest Ubuntu - should be faster to get runner
     
     steps:
     - name: Checkout code
