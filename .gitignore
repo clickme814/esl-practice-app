@@ -1,0 +1,33 @@
+# Build artifacts
+.buildozer/
+bin/
+build/
+dist/
+*.apk
+
+# Virtual environments  
+venv/
+buildenv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
